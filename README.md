@@ -98,7 +98,7 @@ real servers. Provider and profile remainders live on
 
 - [MercuryWorkshop/epoxy-tls](https://github.com/MercuryWorkshop/epoxy-tls):
   upstream epoxy, the wasm TLS transport these profiles are shaped for.
-- [lobsterbs/epoxy-tls](https://github.com/lobsterbs/epoxy-tls): our
+- [8w8s/epoxy-tls](https://github.com/8w8s/epoxy-tls): our
   fork carrying the active `EpoxyIdentity` seam.
-- [lobsterbs/LobsterBrowse](https://github.com/lobsterbs/LobsterBrowse):
+- [8w8s/Xylene](https://github.com/8w8s/Xylene):
   the product surface.
