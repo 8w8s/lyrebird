@@ -1,8 +1,10 @@
 ```
-       \\
-       (o>
-    \\_//)
-     \_/_)
+    __                __    _          __
+   / /_  __________  / /_  (_)________/ /
+  / / / / / ___/ _ \/ __ \/ / ___/ __  / 
+ / / /_/ / /  /  __/ /_/ / / /  / /_/ /  
+/_/\__, /_/   \___/_.___/_/_/   \__,_/   
+  /____/                                 
 ```
 
 # lyrebird
@@ -100,5 +102,3 @@ real servers. Provider and profile remainders live on
   upstream epoxy, the wasm TLS transport these profiles are shaped for.
 - [8w8s/epoxy-tls](https://github.com/8w8s/epoxy-tls): our
   fork carrying the active `EpoxyIdentity` seam.
-- [8w8s/Xylene](https://github.com/8w8s/Xylene):
-  the product surface.
